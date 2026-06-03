@@ -1,0 +1,6 @@
+{
+  "name": "Prajapati Mobile Store",
+  "description": "Lucknow's premier mobile shop featuring product listings and an online booking system for fast, professional smartphone and accessory repairs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
